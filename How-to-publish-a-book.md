@@ -10,7 +10,8 @@ make sure that you have the most recent version via `git pull`.
 - open `$ID.yaml` and fill in the fields. 
   - for more authors, copy the author line as necessary
   - for edited volumes, move the authorline one line down, in the `editors` field
-  - Adjust the number of chapters as necessary (no chapters for monographs)
+  - adjust the number of chapters as necessary (no chapters for monographs)
+  - see existing yaml files for inspiration
 - `git add` and `git commit` the new yaml file
 
 This will ingest the metadata into the system without creating a catalog entry. 
