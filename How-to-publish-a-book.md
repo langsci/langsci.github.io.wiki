@@ -29,7 +29,8 @@ We have to tell the system how many chapters are found in the book
 #release
 - go to `books`/
 - `bash addbook.sh $ID $seriesacronym`, e.g. `bash addbook.sh 42 sidl`
-- `git add`  and `git commit` the new book
+- this will add a catalog entry for the book
+- `git add $ID.md`  and `git commit $ID.md`  
 
 #publish
 - `git push`
